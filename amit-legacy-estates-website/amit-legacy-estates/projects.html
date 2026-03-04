@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore ongoing and completed real estate projects by Amit Legacy Estates on Sultanpur Road & Raebareli Road, Lucknow. Jila Panchayat approved plots.">
+  <title>Projects | Amit Legacy Estates | Lucknow</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav nav--transparent">
+  <div class="nav__inner">
+    <div class="nav__logo">
+      <a href="index.html"><img src="assets/images/logo-transparent.png" alt="Amit Legacy Estates" style="filter:brightness(0) invert(1);"></a>
+    </div>
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-gold nav__cta">Schedule Site Visit</a>
+    <button class="nav__hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav__mobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="projects.html">Projects</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-gold" style="width:fit-content">Schedule Site Visit</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80');"></div>
+  <div class="page-hero__overlay"></div>
+  <div class="container page-hero__content">
+    <div class="reveal">
+      <span class="section-label" style="color:var(--gold);">Our Portfolio</span>
+      <h1 style="color:var(--white);">Projects. <span class="italic-accent gold">Verified.</span></h1>
+      <div class="gold-line"></div>
+      <p style="color:rgba(255,255,255,0.75); max-width:560px; font-size:1.05rem;">
+        Every project listed is Jila Panchayat / Nagar Panchayat approved, personally inspected, and backed by complete documentation — before it ever reaches you.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <div class="container filter-bar__inner">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="ongoing">Ongoing</button>
+    <button class="filter-btn" data-filter="past">Completed</button>
+    <button class="filter-btn" data-filter="sultanpur">Sultanpur Road</button>
+    <button class="filter-btn" data-filter="raebareli">Raebareli Road</button>
+  </div>
+</div>
+
+<!-- ONGOING PROJECTS -->
+<section class="section section--cream">
+  <div class="container">
+    <div style="margin-bottom:48px;" class="reveal">
+      <span class="section-label">Currently Open for Booking</span>
+      <h2>Ongoing Projects</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="projects-grid stagger-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card reveal" data-category="ongoing sultanpur" onclick="openProjectModal({
+        name:'ALE Green Residency',
+        location:'Sultanpur Road, Lucknow',
+        type:'Residential Plots',
+        price:'₹15 Lakh onwards',
+        status:'Booking Open',
+        desc:'ALE Green Residency is a thoughtfully planned residential colony on Sultanpur Road — one of Lucknow\'s fastest-growing corridors. All plots are Jila Panchayat approved, with full documentation shared before any payment is made.',
+        highlights:['Jila Panchayat approved — full documents shared upfront','Plot sizes: 50 to 200 Square Yards','Located 8 km from Lucknow Airport feeder road','Electricity, water and road infrastructure in place','Flexible payment plan available','Zero hidden charges — registry price confirmed in writing']
+      })">
+        <div class="project-card__img">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=70" alt="ALE Green Residency" loading="lazy">
+          <span class="project-card__status">Ongoing</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__name">ALE Green Residency</h3>
+          <p class="project-card__loc">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/></svg>
+            Sultanpur Road, Lucknow
+          </p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">Residential Plots</span>
+            <span class="project-card__tag">Jila Panchayat</span>
+            <span class="project-card__tag">50–200 Sq Yd</span>
+          </div>
+          <div class="project-card__price">₹15 Lakh <span>onwards</span></div>
+          <div class="project-card__footer">
+            <span class="project-card__tag" style="background:#FFF3CD; color:#856404;">● Booking Open</span>
+            <span class="project-card__enquire">View Details <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card reveal reveal-delay-1" data-category="ongoing raebareli" onclick="openProjectModal({
+        name:'ALE Heritage Enclave',
+        location:'Raebareli Road, Lucknow',
+        type:'Premium Residential Plots',
+        price:'₹22 Lakh onwards',
+        status:'Booking Open',
+        desc:'ALE Heritage Enclave on Raebareli Road is designed for discerning buyers seeking larger plot sizes in a premium environment. Located in a zone with active infrastructure development, with Nagar Panchayat approved status and complete legal clarity.',
+        highlights:['Nagar Panchayat approved — verified legal status','Plot sizes: 100 to 400 Square Yards','Corner and regular plot options available','Situated in active infrastructure development zone','Proximity to upcoming commercial hub','Dedicated buyer advisor for the full journey']
+      })">
+        <div class="project-card__img">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=70" alt="ALE Heritage Enclave" loading="lazy">
+          <span class="project-card__status">Ongoing</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__name">ALE Heritage Enclave</h3>
+          <p class="project-card__loc">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/></svg>
+            Raebareli Road, Lucknow
+          </p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">Premium Plots</span>
+            <span class="project-card__tag">Nagar Panchayat</span>
+            <span class="project-card__tag">100–400 Sq Yd</span>
+          </div>
+          <div class="project-card__price">₹22 Lakh <span>onwards</span></div>
+          <div class="project-card__footer">
+            <span class="project-card__tag" style="background:#FFF3CD; color:#856404;">● Booking Open</span>
+            <span class="project-card__enquire">View Details <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card reveal reveal-delay-2" data-category="ongoing sultanpur" onclick="openProjectModal({
+        name:'ALE Royal Gardens',
+        location:'Sultanpur Road, Lucknow',
+        type:'Residential & Corner Plots',
+        price:'₹18 Lakh onwards',
+        status:'Few Plots Remaining',
+        desc:'ALE Royal Gardens is a premium gated residential colony with limited corner plot availability. Located on Sultanpur Road in a zone with confirmed road widening project, making this one of the highest-appreciation potential areas we currently list.',
+        highlights:['Jila Panchayat approved','Corner plots available — higher value and visibility','Plot sizes: 75 to 250 Square Yards','Confirmed road widening project adjacent to colony','Boundary wall and gate included in project','Site visit arranged within 24 hours of enquiry']
+      })">
+        <div class="project-card__img">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=70" alt="ALE Royal Gardens" loading="lazy">
+          <span class="project-card__status">Ongoing</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__name">ALE Royal Gardens</h3>
+          <p class="project-card__loc">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/></svg>
+            Sultanpur Road, Lucknow
+          </p>
+          <div class="project-card__tags">
+            <span class="project-card__tag">Corner Plots</span>
+            <span class="project-card__tag">Jila Panchayat</span>
+            <span class="project-card__tag">75–250 Sq Yd</span>
+          </div>
+          <div class="project-card__price">₹18 Lakh <span>onwards</span></div>
+          <div class="project-card__footer">
+            <span class="project-card__tag" style="background:#d4edda; color:#155724;">● Few Plots Left</span>
+            <span class="project-card__enquire">View Details <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY INVEST -->
+<section class="section section--dark">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:56px;" class="reveal">
+      <span class="section-label">Investment Intelligence</span>
+      <h2>Why Invest in These<br><span class="italic-accent gold">Corridors Now?</span></h2>
+      <div class="gold-line gold-line--center"></div>
+    </div>
+    <div class="grid-3 stagger-grid">
+      <div class="invest-card reveal">
+        <div class="invest-card__icon">📈</div>
+        <h4>Appreciation Ahead of the Market</h4>
+        <p>Both Sultanpur Road and Raebareli Road are in early-infrastructure stages — the optimal time to buy before appreciation absorbs the early-mover advantage.</p>
+      </div>
+      <div class="invest-card reveal reveal-delay-1">
+        <div class="invest-card__icon">🛣️</div>
+        <h4>Active Road Development</h4>
+        <p>Widening projects, new flyovers and connectivity upgrades on both corridors are government-confirmed — all actively driving property values upward.</p>
+      </div>
+      <div class="invest-card reveal reveal-delay-2">
+        <div class="invest-card__icon">🏫</div>
+        <h4>Education & Employment Proximity</h4>
+        <p>Several new industrial, educational and healthcare institutions are established or under development along both corridors — creating strong rental demand potential.</p>
+      </div>
+      <div class="invest-card reveal reveal-delay-3">
+        <div class="invest-card__icon">✅</div>
+        <h4>Legal Safety — Zero Compromise</h4>
+        <p>Every plot we list carries Jila or Nagar Panchayat approval. Legal due diligence completed before any listing reaches you. No ambiguity, no risk.</p>
+      </div>
+      <div class="invest-card reveal reveal-delay-4">
+        <div class="invest-card__icon">💰</div>
+        <h4>Transparent Pricing Always</h4>
+        <p>The price you see is what you pay. No registry-day revelations. All pricing confirmed in writing before site visit. Our commitment is your protection.</p>
+      </div>
+      <div class="invest-card reveal reveal-delay-5">
+        <div class="invest-card__icon">🤝</div>
+        <h4>Post-Sale Support</h4>
+        <p>We remain your advisor after the purchase — on resale, market trends, or neighbour connectivity. Our relationship doesn't end at registry.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAST PROJECTS -->
+<section class="section section--cream">
+  <div class="container">
+    <div style="margin-bottom:48px;" class="reveal">
+      <span class="section-label">Successfully Completed</span>
+      <h2>Past Projects</h2>
+      <div class="gold-line"></div>
+      <p style="max-width:560px;">Every project below was completed with zero legal disputes and full client satisfaction. These are the foundations of our reputation.</p>
+    </div>
+    <div class="past-projects-grid stagger-grid">
+      <div class="past-project reveal" data-category="past sultanpur">
+        <div class="past-project__year">2021–22</div>
+        <div class="past-project__body">
+          <h4>ALE Sunrise Colony</h4>
+          <p class="past-project__loc">Sultanpur Road · Residential Plots</p>
+          <div class="past-project__tags">
+            <span class="project-card__tag">48 Plots · Sold Out</span>
+            <span class="project-card__tag">Jila Panchayat</span>
+          </div>
+          <div class="past-project__result">
+            <span class="past-project__metric">₹11L → ₹21L</span>
+            <span class="past-project__metric-label">average price appreciation for early buyers</span>
+          </div>
+        </div>
+      </div>
+      <div class="past-project reveal reveal-delay-1" data-category="past raebareli">
+        <div class="past-project__year">2022–23</div>
+        <div class="past-project__body">
+          <h4>ALE Silver Meadows</h4>
+          <p class="past-project__loc">Raebareli Road · Residential Plots</p>
+          <div class="past-project__tags">
+            <span class="project-card__tag">62 Plots · Sold Out</span>
+            <span class="project-card__tag">Nagar Panchayat</span>
+          </div>
+          <div class="past-project__result">
+            <span class="past-project__metric">₹14L → ₹28L</span>
+            <span class="past-project__metric-label">average price appreciation for early buyers</span>
+          </div>
+        </div>
+      </div>
+      <div class="past-project reveal reveal-delay-2" data-category="past sultanpur">
+        <div class="past-project__year">2023–24</div>
+        <div class="past-project__body">
+          <h4>ALE Golden Heights</h4>
+          <p class="past-project__loc">Sultanpur Road · Premium Residential</p>
+          <div class="past-project__tags">
+            <span class="project-card__tag">35 Plots · Sold Out</span>
+            <span class="project-card__tag">Jila Panchayat</span>
+          </div>
+          <div class="past-project__result">
+            <span class="past-project__metric">₹18L → ₹32L</span>
+            <span class="past-project__metric-label">average price appreciation for early buyers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION MAP -->
+<section class="section section--dark">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:48px;" class="reveal">
+      <span class="section-label">Where We Operate</span>
+      <h2>Our Coverage <span class="italic-accent gold">Zones</span></h2>
+      <div class="gold-line gold-line--center"></div>
+    </div>
+    <div class="map-container reveal">
+      <iframe
+        src="https://maps.google.com/maps?q=Sultanpur+Road+Lucknow&output=embed"
+        width="100%"
+        height="450"
+        style="border:0; border-radius:4px; filter:grayscale(20%) invert(10%);"
+        allowfullscreen
+        loading="lazy"
+        title="Amit Legacy Estates Coverage Map">
+      </iframe>
+    </div>
+    <div class="coverage-pills reveal" style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap; justify-content:center;">
+      <span class="pill">📍 Sultanpur Road</span>
+      <span class="pill">📍 Raebareli Road</span>
+      <span class="pill">📍 Lucknow Periphery</span>
+    </div>
+  </div>
+</section>
+
+<!-- BROCHURE + CTA -->
+<section class="section section--cream">
+  <div class="container">
+    <div class="brochure-cta-grid">
+      <div class="brochure-card reveal">
+        <div class="brochure-card__icon">📄</div>
+        <h3>Download Project Brochure</h3>
+        <p>Get detailed information on all ongoing projects — plot sizes, pricing, location maps, legal approvals and payment plans — delivered to your WhatsApp.</p>
+        <a href="https://wa.me/919999999999?text=Please%20send%20me%20the%20project%20brochure" class="btn btn-whatsapp" target="_blank">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.088.537 4.053 1.475 5.766L0 24l6.409-1.432A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          Get Brochure on WhatsApp
+        </a>
+      </div>
+      <div class="site-visit-card reveal reveal-delay-2">
+        <div class="brochure-card__icon">🏡</div>
+        <h3>Schedule a Site Visit</h3>
+        <p>Walk the land. Understand the neighbourhood. Ask every question. We insist on site visits before any decision — that's how sound investments are made.</p>
+        <a href="contact.html" class="btn btn-gold">Schedule Free Visit →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div id="projectModal" class="modal">
+  <div class="modal-overlay"></div>
+  <div class="modal-box">
+    <button class="modal-close" aria-label="Close">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-status-badge">
+      <span class="project-card__status modal-status">Ongoing</span>
+    </div>
+    <h2 class="modal-title" style="font-family:var(--ff-serif); font-size:1.8rem; color:var(--navy); margin-bottom:4px;"></h2>
+    <p class="modal-location" style="color:var(--text-muted); font-size:0.85rem; margin-bottom:24px;"></p>
+
+    <div class="modal-meta">
+      <div class="modal-meta-item">
+        <span class="modal-meta-label">Property Type</span>
+        <span class="modal-type" style="font-weight:600;"></span>
+      </div>
+      <div class="modal-meta-item">
+        <span class="modal-meta-label">Starting Price</span>
+        <span class="modal-price" style="font-weight:700; color:var(--navy); font-family:var(--ff-serif);"></span>
+      </div>
+      <div class="modal-meta-item">
+        <span class="modal-meta-label">Status</span>
+        <span class="modal-status" style="color:#856404; font-weight:600;"></span>
+      </div>
+    </div>
+
+    <p class="modal-desc" style="margin:20px 0; line-height:1.8;"></p>
+
+    <h4 style="margin-bottom:12px; font-size:0.85rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold);">Key Highlights</h4>
+    <ul class="modal-highlights" style="display:grid; grid-template-columns:1fr 1fr; gap:8px;"></ul>
+
+    <div class="modal-actions">
+      <a class="modal-wa btn btn-whatsapp" href="#" target="_blank">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.088.537 4.053 1.475 5.766L0 24l6.409-1.432A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        WhatsApp Enquiry
+      </a>
+      <a href="contact.html" class="btn btn-navy">Schedule Site Visit</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">
+          <img src="assets/images/logo-transparent.png" alt="Amit Legacy Estates" style="filter:brightness(0) invert(1); height:50px;">
+        </div>
+        <p class="footer__tagline">Where Trust Becomes Property.</p>
+        <p class="footer__desc">Lucknow's trust-first real estate partner. Helping families find legally approved plots since 2016.</p>
+      </div>
+      <div>
+        <h4 class="footer__heading">Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__heading">Projects</h4>
+        <ul class="footer__links">
+          <li><a href="#">ALE Green Residency</a></li>
+          <li><a href="#">ALE Heritage Enclave</a></li>
+          <li><a href="#">ALE Royal Gardens</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__heading">Contact</h4>
+        <div class="footer__contact-item">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          +91 99999 99999
+        </div>
+        <div class="footer__contact-item">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          info@amitlegacyestates.com
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Amit Legacy Estates. All Rights Reserved.</span>
+      <span>Sultanpur Road · Raebareli Road · Lucknow, UP</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919999999999" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg width="26" height="26" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.088.537 4.053 1.475 5.766L0 24l6.409-1.432A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+<script src="js/projects.js"></script>
+</body>
+</html>
